@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Выбор микрофона">
+  <rect x="2" y="2" width="28" height="28" rx="8" fill="#216e58"/>
+  <path d="M16 6c-3 0-5 2-5 5v6c0 3 2 5 5 5s5-2 5-5v-6c0-3-2-5-5-5Z" fill="#f3ead8"/>
+  <path d="M8 15v2c0 5 3 8 8 8s8-3 8-8v-2" fill="none" stroke="#f3ead8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M16 25v3M12 28h8" stroke="#f3ead8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M23 6h4M25 4v4" stroke="#d7ad55" stroke-width="2" stroke-linecap="round"/>
+</svg>

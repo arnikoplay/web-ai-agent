@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Запуск">
+  <defs>
+    <linearGradient id="ship" x1="28" y1="16" x2="70" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9E7A4"/>
+      <stop offset="0.55" stop-color="#E9663D"/>
+      <stop offset="1" stop-color="#8F2C1D"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="12" y1="76" x2="72" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3FD0A0"/>
+      <stop offset="0.55" stop-color="#D7AD55"/>
+      <stop offset="1" stop-color="#E9663D"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="42" fill="#11110F"/>
+  <path d="M17 78c19-5 37-16 54-33" fill="none" stroke="url(#trail)" stroke-width="7" stroke-linecap="round"/>
+  <path d="M68 14c-18 5-33 16-45 34l-2 14 14-2c18-12 29-27 34-45a2 2 0 0 0-1-1Z" fill="url(#ship)"/>
+  <circle cx="53" cy="31" r="7" fill="#11110F" stroke="#F3EAD8" stroke-width="4"/>
+  <path d="M29 61 18 78l17-11" fill="#3FD0A0"/>
+  <path d="M61 55c7 0 12 5 13 14-9-1-14-6-14-13" fill="#D7AD55"/>
+  <path d="M39 33c0-7-5-12-14-13 1 9 6 14 13 14" fill="#F3EAD8"/>
+</svg>

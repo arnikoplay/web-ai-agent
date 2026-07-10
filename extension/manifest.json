@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Web AI Agent",
+  "description": "AI agent for controlling the current browser profile through a local native host.",
+  "version": "0.2.22",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtpKA4/DfAuvWXwKbOUxMr6P/0KWsfTMhTMTOgnblS5sojv7WoqXg1FBLe1gjGvCbY7Te6aC12UEYlfrmXr+tYLaQqaTysXwD2vcPGu4FE+1ZrfAF5ZnMxnylxjpjellzaL6Hthy2mmaArsiacfeQAS+Ha6k9heovXWYwZeSUC2p5V6io3svPTpB9nYV+nMOOJXvirEt2cT7a95xyk3WFq3rg+KSRtp1hV3u3k92sTt0ljrQQyci6gTvybD1BRoYypDTsUtVqkhGmmt6tmL2DB1SaPcUFSpEDsati0kSluY5XJNLWTy/V68BeqwSND9T7bXfK3X1+2DNzxr9/zT1vCwIDAQAB",
+  "permissions": [
+    "activeTab",
+    "nativeMessaging",
+    "sidePanel",
+    "scripting",
+    "storage",
+    "tabGroups",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Открыть Web AI Agent"
+  },
+  "side_panel": {
+    "default_path": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content_script.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

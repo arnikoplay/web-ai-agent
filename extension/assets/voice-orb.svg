@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Микрофон">
+  <rect x="8" y="8" width="80" height="80" rx="24" fill="#123f35"/>
+  <path d="M48 18c-8 0-14 6-14 14v18c0 8 6 14 14 14s14-6 14-14V32c0-8-6-14-14-14Z" fill="#f3ead8"/>
+  <path d="M42 33h12M42 43h12" stroke="#216e58" stroke-width="4" stroke-linecap="round"/>
+  <path d="M27 47v4c0 12 9 22 21 22s21-10 21-22v-4" fill="none" stroke="#f3ead8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M48 73v11M36 84h24" stroke="#f3ead8" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="73" cy="23" r="7" fill="#d7ad55"/>
+</svg>

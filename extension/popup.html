@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <title>Web AI Agent</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="masthead">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-copy">
+          <h1>Web AI Agent</h1>
+          <span id="status">готов</span>
+        </div>
+        <button id="stopBtn" class="stop-button" type="button">Стоп</button>
+      </header>
+
+      <nav class="switcher" aria-label="Разделы">
+        <button class="switcher-button active" type="button" data-view="command">Команда</button>
+        <button class="switcher-button" type="button" data-view="stats">Статистика</button>
+      </nav>
+
+      <section id="commandView" class="view active">
+        <div class="command-card">
+          <label for="taskInput">Задача агенту</label>
+          <textarea id="taskInput" placeholder="Например: включи трек shape of you на Яндекс Музыке"></textarea>
+          <div class="actions">
+            <button id="voiceBtn" class="image-action voice-action" type="button" aria-label="Микрофон">
+              <img src="assets/voice-orb.svg" alt="">
+              <span>Микрофон</span>
+            </button>
+            <button id="runBtn" class="image-action run-action" type="button" aria-label="Отправить задачу">
+              <img src="assets/launch-comet.svg" alt="">
+              <span>Отправить</span>
+            </button>
+          </div>
+          <div class="mic-picker">
+            <img src="assets/mic-select.svg" alt="" aria-hidden="true">
+            <select id="micSelect" aria-label="Выбор микрофона">
+              <option value="">Микрофон Windows по умолчанию</option>
+            </select>
+            <button id="refreshMicBtn" class="mic-refresh" type="button" aria-label="Обновить список микрофонов">Обн.</button>
+          </div>
+          <div id="voiceStatus" class="voice-status">Нажми «Микрофон» и скажи команду. Для завершения нажми «Стоп».</div>
+        </div>
+
+        <section id="planPanel" class="plan-panel" hidden>
+          <div class="section-title">План</div>
+          <div id="planGoal" class="plan-goal"></div>
+          <ol id="planList" class="plan-list"></ol>
+        </section>
+
+        <section class="journal">
+          <div class="section-title">Журнал</div>
+          <div id="log" class="log"></div>
+        </section>
+      </section>
+
+      <section id="statsView" class="view">
+        <div class="stats-hero">
+          <span>Расход API</span>
+          <strong id="totalTokens">0</strong>
+          <small>токенов в текущей задаче</small>
+        </div>
+        <div class="usage-grid">
+          <div class="metric-card">
+            <span>Промпт</span>
+            <strong id="promptTokens">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Ответ</span>
+            <strong id="completionTokens">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Запросов</span>
+            <strong id="requestCount">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Последний</span>
+            <strong id="lastTokens">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Planner</span>
+            <strong id="plannerTokens">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Verifier</span>
+            <strong id="verifierTokens">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Executor</span>
+            <strong id="executorTokens">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Сессия всего</span>
+            <strong id="sessionTokens">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Символов в последнем prompt</span>
+            <strong id="lastPromptChars">0</strong>
+          </div>
+          <div class="metric-card">
+            <span>Последняя роль</span>
+            <strong id="lastRole">—</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
